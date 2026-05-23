@@ -1,0 +1,3 @@
+nama: nabila 
+nim: 123456
+jurusan: sistemm informasi
